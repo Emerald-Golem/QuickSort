@@ -21,6 +21,10 @@ public class Main {
     }
 
     public static void main(String[] args) {
-
+        String[] arr = {"a", "bc", "a", "freedom", "bb", "acb", "bac", "abc", "free", "a"};
+        quickSort(arr, 0, arr.length);
+        for (String s: arr){
+            System.out.println(s);
+        }
     }
 }
